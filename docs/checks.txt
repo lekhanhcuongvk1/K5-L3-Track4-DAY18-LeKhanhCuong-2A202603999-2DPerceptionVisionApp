@@ -1,0 +1,22 @@
+test_dataset_sources_and_images_disjoint (test_gauge.GaugeIntegrationTests.test_dataset_sources_and_images_disjoint) ... ok
+test_invalid_requests_rejected (test_gauge.GaugeIntegrationTests.test_invalid_requests_rejected) ... ok
+test_measured_model_beats_constant_baseline (test_gauge.GaugeIntegrationTests.test_measured_model_beats_constant_baseline) ... ok
+test_unseen_demo_images_drive_alerts (test_gauge.GaugeIntegrationTests.test_unseen_demo_images_drive_alerts) ... ok
+test_user_threshold_changes_decision (test_gauge.GaugeIntegrationTests.test_user_threshold_changes_decision) ... ok
+test_demo_directory_and_empty_demo_are_rejected (test_verify.VerifyTests.test_demo_directory_and_empty_demo_are_rejected) ... ok
+test_error_images_alone_do_not_satisfy_demo_check (test_verify.VerifyTests.test_error_images_alone_do_not_satisfy_demo_check) ... ok
+test_ignored_local_file_is_skipped_until_staged (test_verify.VerifyTests.test_ignored_local_file_is_skipped_until_staged) ... ok
+test_image_id_is_not_a_metric (test_verify.VerifyTests.test_image_id_is_not_a_metric) ... ok
+test_legacy_metric_written_in_prose_is_accepted (test_verify.VerifyTests.test_legacy_metric_written_in_prose_is_accepted) ... ok
+test_val_metric_is_not_test_metric (test_verify.VerifyTests.test_val_metric_is_not_test_metric) ... ok
+test_valid_demo_file_or_declared_link (test_verify.VerifyTests.test_valid_demo_file_or_declared_link) ... ok
+test_weights_link_is_not_a_demo (test_verify.VerifyTests.test_weights_link_is_not_a_demo) ... ok
+
+----------------------------------------------------------------------
+Ran 13 tests in 1.837s
+
+OK
+
+
+ĐẠT KIỂM TRA ĐỊNH DẠNG · 0 lỗi, 6 file demo, 0 link
+Chạy lại app, mở log và kiểm quyền mở các link trước khi nộp.

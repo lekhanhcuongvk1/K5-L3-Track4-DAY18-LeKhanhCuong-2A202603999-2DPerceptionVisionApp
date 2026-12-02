@@ -1,0 +1,21 @@
+{
+  "band": [
+    0.35,
+    0.68
+  ],
+  "alpha": 100,
+  "val_mae": 0.5337209717723843,
+  "train_seconds": 3.102251799995429,
+  "train_count": 640,
+  "val_count": 160,
+  "test_used": false,
+  "model_sha256": "c9aa9ba65915b4f07cedaa4c033d3027808d367b2893228bc81cd610933306e0",
+  "learned_coefficient": [
+    0.37260413889257604
+  ],
+  "learned_intercept": -50.58288252354047,
+  "baseline_train_mean": 49.7369976125,
+  "alert_low": 20,
+  "alert_high": 70,
+  "tolerance": 5
+}

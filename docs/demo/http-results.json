@@ -1,0 +1,26 @@
+[
+  {
+    "case": "normal",
+    "actual": 45,
+    "high": 70.0,
+    "low": 20.0,
+    "state": "NORMAL",
+    "value": 44.06
+  },
+  {
+    "case": "high",
+    "actual": 90,
+    "high": 70.0,
+    "low": 20.0,
+    "state": "HIGH",
+    "value": 90.82
+  },
+  {
+    "case": "low",
+    "actual": 10,
+    "high": 70.0,
+    "low": 20.0,
+    "state": "LOW",
+    "value": 9.59
+  }
+]

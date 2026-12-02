@@ -1,12 +1,11 @@
-# Thành viên nhóm
+# Thông tin bài làm cá nhân
 
-Điền file này khi làm nhóm. Mỗi thành viên tự nộp cùng link repo trên LMS.
+| Họ và tên | MSSV | Hình thức |
+|---|---|---|
+| Lê Khánh Cường | 2A202603999 | Cá nhân |
 
-| Họ và tên | MSSV | Vai trò | Phần việc |
-|---|---|---|---|
-| … | … | Trưởng nhóm | … |
-| … | … | Thành viên | … |
+Đề tài: **GaugeWatch — Đọc đồng hồ kim và cảnh báo theo ngưỡng**.
 
-## Đóng góp cá nhân (INDIVIDUAL)
+## Nội dung bài làm
 
-Mỗi người thêm một tiêu đề theo mẫu `### HoVaTen-MSSV`, rồi ghi phần đã hoàn thành và một điều đã học.
+Bài làm gồm bộ dữ liệu tổng hợp có nhãn, mô hình hồi quy đọc giá trị từ đặc trưng ảnh, chương trình đánh giá, ứng dụng Flask và báo cáo kết quả. Chi tiết phương pháp, số liệu và giới hạn nằm trong REPORT.md; tiến độ theo checkpoint được ghi tại PLAN.md.

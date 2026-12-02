@@ -6,3 +6,5 @@ runs/
 .env
 dataset/labels/*.cache
 /yolo26n.pt
+docs/app-stdout.log
+docs/app-stderr.log
