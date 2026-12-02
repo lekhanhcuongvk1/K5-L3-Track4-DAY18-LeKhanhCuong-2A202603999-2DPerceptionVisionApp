@@ -1,0 +1,14 @@
+Kết quả test: MAE = 0.549718
+{
+  "test_count": 160,
+  "MAE": 0.5497177862478554,
+  "within_5": 1.0,
+  "alert_accuracy": 0.99375,
+  "max_error": 1.5112709949257166,
+  "errors_over_5": 0,
+  "baseline_constant_MAE": 23.680005392187503,
+  "mean_inference_ms": 1.360436249160557,
+  "model_sha256": "c9aa9ba65915b4f07cedaa4c033d3027808d367b2893228bc81cd610933306e0",
+  "low": 20,
+  "high": 70
+}

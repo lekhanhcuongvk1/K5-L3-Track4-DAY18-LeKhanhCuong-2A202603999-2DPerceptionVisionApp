@@ -1,4 +1,42 @@
-# Lab N18 · App thị giác của riêng bạn
+# GaugeWatch — Đọc đồng hồ kim
+
+**Lê Khánh Cường · MSSV 2A202603999**
+
+K5 · L3 · Track 4 · Day 18 — Bài làm cá nhân
+
+Ứng dụng thị giác máy tính: trích hướng kim từ pixel, dùng Ridge đã train để đọc giá trị và cảnh báo LOW/NORMAL/HIGH theo ngưỡng.
+
+- **Báo cáo và giới hạn:** [REPORT.md](REPORT.md).
+- **Kế hoạch/checkpoint:** [PLAN.md](PLAN.md).
+- **Kết quả chạy thử:** [docs/demo/README.md](docs/demo/README.md), gồm ảnh đầu vào và kết quả trả về từ API.
+- **Kết quả:** 960 ảnh tự sinh, train/val/test theo nguồn 640/160/160; test MAE **0.549718/100**, đúng cảnh báo **159/160** ở khoảng 20–70. Chưa xác thực trên ảnh thực.
+
+Chạy bằng venv Windows đã chuẩn bị:
+
+```powershell
+$LabPython = Join-Path $env:TEMP 'ai20k-day18-gaugewatch/Scripts/python.exe'
+& $LabPython -m gauge.app
+```
+
+Mở **http://127.0.0.1:8018**. Nếu chưa có venv, xem mục 8 REPORT hoặc chạy `.\run.ps1 app`. Thư viện khóa trong `requirements-lock.txt`.
+
+```powershell
+& $LabPython -m gauge.data
+& $LabPython -m gauge.train
+& $LabPython -m gauge.evaluate
+& $LabPython -m unittest discover -s tests -v
+& $LabPython -X utf8 verify.py
+```
+
+Các lệnh tái tạo ghi lại những file kết quả cùng tên. Việc chọn cấu hình sử dụng tập val; tập test chỉ dùng để đánh giá cuối. Mã nguồn nằm trong `gauge/`, trọng số tại `models/final.joblib`, dữ liệu trong `dataset/`.
+
+---
+
+## Tài liệu đề bài gốc
+
+Phần dưới giữ nguyên hướng dẫn của lab để tiện đối chiếu với bài làm.
+
+### Lab N18 · App thị giác của riêng bạn
 
 **K5 · L3 · Track 4 · Day 18.** Làm cá nhân hoặc theo nhóm. Thời lượng trên lớp là 2 giờ.
 

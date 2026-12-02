@@ -1,0 +1,44 @@
+{
+  "counts": {
+    "train": 640,
+    "val": 160,
+    "test": 160
+  },
+  "sources": {
+    "train": [
+      "design-00",
+      "design-01",
+      "design-02",
+      "design-03",
+      "design-04",
+      "design-05",
+      "design-06",
+      "design-07",
+      "design-08",
+      "design-09",
+      "design-10",
+      "design-11",
+      "design-12",
+      "design-13",
+      "design-14",
+      "design-15"
+    ],
+    "val": [
+      "design-16",
+      "design-17",
+      "design-18",
+      "design-19"
+    ],
+    "test": [
+      "design-20",
+      "design-21",
+      "design-22",
+      "design-23"
+    ]
+  },
+  "duplicate_images": 0,
+  "labels_in_range": true,
+  "label_method": "Exact renderer control value; analytic angle = 135 + 2.7 * value degrees.",
+  "license": "Project-generated synthetic images, CC0-1.0 dedication.",
+  "limitations": "All sources share one renderer and circular scale geometry; unseen designs are not independent real photographs."
+}
